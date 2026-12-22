@@ -1,6 +1,12 @@
 ignore.txt
 notebook/mongoDB_demo.ipynb
-artifcts/
+notebook/data.csv
+notebook/*.pkl
+artifact/
+logs/
+MLOPS-Project.git/
+*.pkl
+*.npy
 
 
 

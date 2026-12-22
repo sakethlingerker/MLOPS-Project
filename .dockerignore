@@ -8,5 +8,8 @@ template.py
 demo.py
 README.md
 LICENSE
-src.egg.-info
+src.egg-info
 notebook
+MLOPS-Project.git
+tests
+.github
